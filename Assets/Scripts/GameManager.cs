@@ -120,7 +120,8 @@ public class GameManager : MonoBehaviour
     }
 
  //Place the pieces randomly in the visible area
-        private void Scatter() {
+        private void Scatter() 
+        {
             //Calculate the visible orthographic size of the screen
             float orthoHeight = Camera.main.orthographicSize;
             float screenAspect = (float)Screen.width / Screen.height;
