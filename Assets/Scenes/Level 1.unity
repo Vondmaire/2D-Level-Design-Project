@@ -157,7 +157,7 @@ MonoBehaviour:
   gameHolder: {fileID: 784301483}
   piecePrefab: {fileID: 2103842371890230703, guid: 11dc68f362f6e4cfbb1881930e53e66d, type: 3}
   imageTextures:
-  - {fileID: 2800000, guid: 1d1a2739f56c54908b7bcae74aaef992, type: 3}
+  - {fileID: 2800000, guid: b0da07c0202166d40a3b8e8da643379d, type: 3}
   levelSelectPanel: {fileID: 1016195731}
   levelSelectPrefab: {fileID: 678468613}
   playAgainButton: {fileID: 1472972951}
@@ -670,7 +670,7 @@ PrefabInstance:
     - target: {fileID: 3617532048737589536, guid: f728e12fefd4c4c739fd142246afa8cf, type: 3}
       propertyPath: m_Sprite
       value: 
-      objectReference: {fileID: 6437793017012084480, guid: 1d1a2739f56c54908b7bcae74aaef992, type: 3}
+      objectReference: {fileID: 54868265662540785, guid: b0da07c0202166d40a3b8e8da643379d, type: 3}
     - target: {fileID: 5283258535089818509, guid: f728e12fefd4c4c739fd142246afa8cf, type: 3}
       propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.size
       value: 1

@@ -7,9 +7,9 @@ public class LevelSelectManager : MonoBehaviour
         SceneManager.LoadScene("Level 1");
     }
     public void level2Select(){
-        SceneManager.LoadScene("Level 1");
+        SceneManager.LoadScene("Level 2");
     }
     public void level3Select(){
-        SceneManager.LoadScene("Level 1");
+        SceneManager.LoadScene("Level 3");
     }
 }
