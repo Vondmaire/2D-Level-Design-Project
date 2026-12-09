@@ -670,7 +670,7 @@ PrefabInstance:
     - target: {fileID: 3617532048737589536, guid: f728e12fefd4c4c739fd142246afa8cf, type: 3}
       propertyPath: m_Sprite
       value: 
-      objectReference: {fileID: 6437793017012084480, guid: 1d1a2739f56c54908b7bcae74aaef992, type: 3}
+      objectReference: {fileID: 54868265662540785, guid: b0da07c0202166d40a3b8e8da643379d, type: 3}
     - target: {fileID: 5283258535089818509, guid: f728e12fefd4c4c739fd142246afa8cf, type: 3}
       propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.size
       value: 1
